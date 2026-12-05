@@ -7,35 +7,35 @@
 <title>Latihan Terbimbing Jurnal</title>
 <style>
 :root{--green:#6d28d9;--green2:#8b5cf6;--mint:#ede9fe;--gold:#c4b5fd;--ink:#21163b;--muted:#6f6684;--line:#e2d9f2;--paper:#fff;--bg:#f8fafc;--red:#dc2626;--blue:#7c3aed}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:14px}button,input,select,textarea{font:inherit}button{cursor:pointer}.topbar{background:var(--green);color:#fff;padding:18px 20px}.top-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px}.logo{width:43px;height:43px;border-radius:12px;background:var(--gold);color:var(--green);display:grid;place-items:center;font-weight:900;font-size:20px}.brand h1{font-size:18px;margin:0}.brand p{margin:3px 0 0;color:#c9ded7;font-size:12px}.period{font-size:12px;background:#ffffff18;border:1px solid #ffffff30;padding:8px 11px;border-radius:10px;white-space:nowrap}.wrap{max-width:1200px;margin:22px auto;padding:0 16px}.welcome{background:linear-gradient(115deg,#123c35,#246b5a);color:#fff;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:20px;align-items:center}.welcome h2{font-size:23px;margin:0 0 7px}.welcome p{margin:0;color:#d8e9e2;line-height:1.5}.pill{display:inline-block;background:#ffffff1d;border:1px solid #ffffff36;padding:6px 10px;border-radius:99px;font-size:11px;margin-bottom:10px}.student-chip{min-width:190px;background:#ffffff13;border:1px solid #ffffff30;border-radius:14px;padding:13px}.student-chip small{display:block;color:#c9ded7;margin-bottom:5px}.student-chip strong{font-size:15px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:15px}.stat span{color:var(--muted);font-size:12px}.stat strong{display:block;font-size:20px;margin-top:4px}.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:16px;align-items:start}.side,.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}.side{padding:12px;position:sticky;top:10px}.side-title{font-size:11px;font-weight:800;letter-spacing:.09em;color:var(--muted);padding:8px 9px 10px}.nav{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;text-align:left;padding:10px;border-radius:10px;color:#465650;margin-bottom:3px}.nav .n{width:25px;height:25px;border-radius:8px;background:#edf2ef;display:grid;place-items:center;font-size:11px;font-weight:800;flex-shrink:0}.nav.active{background:var(--mint);color:var(--green);font-weight:750}.nav.active .n{background:var(--green);color:#fff}.nav .label{font-size:12px}.content-head{padding:20px 22px 15px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;align-items:start}.content-head h2{margin:0;font-size:20px}.content-head p{margin:5px 0 0;color:var(--muted);font-size:12px;line-height:1.5}.sheet-badge{font-size:11px;background:#f1f5f3;border:1px solid var(--line);padding:6px 9px;border-radius:8px;white-space:nowrap}.panel-body{padding:18px 22px 22px}.notice{background:#fff8e7;border:1px solid #f2dfaa;color:#70541a;border-radius:11px;padding:12px 14px;font-size:12px;line-height:1.55;margin-bottom:15px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 12px;font-weight:700;color:var(--ink)}.btn.primary{background:var(--green);border-color:var(--green);color:#fff}.btn.gold{background:var(--gold);border-color:var(--gold);color:#26352e}.btn.small{font-size:12px;padding:7px 9px}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:11px;margin:10px 0 15px}table{border-collapse:collapse;width:100%;min-width:650px;background:#fff}th{background:#f0f5f2;color:#43534c;text-align:left;font-size:11px;letter-spacing:.02em;padding:10px 9px;border-bottom:1px solid var(--line);white-space:nowrap}td{padding:8px 9px;border-bottom:1px solid #edf1ef;vertical-align:top;font-size:12px}tr:last-child td{border-bottom:0}td input,td select{width:100%;min-width:80px;border:1px solid #d9e2dd;border-radius:7px;padding:8px;background:#fff;color:var(--ink)}td input[type=number]{min-width:95px}td .date{min-width:100px}.trans-no{font-weight:800;color:var(--green)}.trans-desc{min-width:250px;line-height:1.45}.muted{color:var(--muted)}.section-title{font-weight:800;font-size:13px;margin:18px 0 8px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}.field input,.field select{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;background:#fff}.login{max-width:450px;margin:45px auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}.login h2{margin:0 0 5px}.login p{color:var(--muted);font-size:13px;line-height:1.5}.login .field{margin:14px 0}.login .btn{width:100%;padding:12px}.bottom-actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px;margin-top:18px}.scorebox{border-radius:12px;padding:15px;background:var(--mint);border:1px solid #c9e2d7;margin-top:15px}.scorebox h3{margin:0 0 5px}.scorebox p{margin:0;color:#3b5b4f;line-height:1.5}.empty{padding:28px;text-align:center;color:var(--muted)}.footer{text-align:center;padding:22px;color:var(--muted);font-size:11px}.hidden{display:none!important}.hint{font-size:11px;color:var(--muted);line-height:1.5}.tag{font-size:10px;font-weight:800;border-radius:5px;padding:4px 6px;background:#eaf1ed;color:#2a5a49}.debit{color:#17664c;font-weight:800}.credit{color:#245d9d;font-weight:800}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:14px}button,input,select,textarea{font:inherit}button{cursor:pointer}.topbar{background:var(--green);color:#fff;padding:18px 20px}.top-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px}.logo{width:43px;height:43px;border-radius:12px;background:var(--gold);color:var(--green);display:grid;place-items:center;font-weight:900;font-size:20px}.brand h1{font-size:18px;margin:0}.brand p{margin:3px 0 0;color:#c9ded7;font-size:12px}.period{font-size:12px;background:#ffffff18;border:1px solid #ffffff30;padding:8px 11px;border-radius:10px;white-space:nowrap}.wrap{max-width:1200px;margin:22px auto;padding:0 16px}.welcome{background:linear-gradient(115deg,#5b21b6,#6d28d9);color:#fff;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:20px;align-items:center}.welcome h2{font-size:23px;margin:0 0 7px}.welcome p{margin:0;color:#d8e9e2;line-height:1.5}.pill{display:inline-block;background:#ffffff1d;border:1px solid #ffffff36;padding:6px 10px;border-radius:99px;font-size:11px;margin-bottom:10px}.student-chip{min-width:190px;background:#ffffff13;border:1px solid #ffffff30;border-radius:14px;padding:13px}.student-chip small{display:block;color:#c9ded7;margin-bottom:5px}.student-chip strong{font-size:15px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:15px}.stat span{color:var(--muted);font-size:12px}.stat strong{display:block;font-size:20px;margin-top:4px}.layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:16px;align-items:start}.side,.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}.side{padding:12px;position:sticky;top:10px}.side-title{font-size:11px;font-weight:800;letter-spacing:.09em;color:var(--muted);padding:8px 9px 10px}.nav{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;text-align:left;padding:10px;border-radius:10px;color:#465650;margin-bottom:3px}.nav .n{width:25px;height:25px;border-radius:8px;background:#edf2ef;display:grid;place-items:center;font-size:11px;font-weight:800;flex-shrink:0}.nav.active{background:var(--mint);color:var(--green);font-weight:750}.nav.active .n{background:var(--green);color:#fff}.nav .label{font-size:12px}.content-head{padding:20px 22px 15px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;align-items:start}.content-head h2{margin:0;font-size:20px}.content-head p{margin:5px 0 0;color:var(--muted);font-size:12px;line-height:1.5}.sheet-badge{font-size:11px;background:#f1f5f3;border:1px solid var(--line);padding:6px 9px;border-radius:8px;white-space:nowrap}.panel-body{padding:18px 22px 22px}.notice{background:#fff8e7;border:1px solid #f2dfaa;color:#70541a;border-radius:11px;padding:12px 14px;font-size:12px;line-height:1.55;margin-bottom:15px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 12px;font-weight:700;color:var(--ink)}.btn.primary{background:var(--green);border-color:var(--green);color:#fff}.btn.gold{background:var(--gold);border-color:var(--gold);color:#26352e}.btn.small{font-size:12px;padding:7px 9px}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:11px;margin:10px 0 15px}table{border-collapse:collapse;width:100%;min-width:650px;background:#fff}th{background:#f0f5f2;color:#43534c;text-align:left;font-size:11px;letter-spacing:.02em;padding:10px 9px;border-bottom:1px solid var(--line);white-space:nowrap}td{padding:8px 9px;border-bottom:1px solid #edf1ef;vertical-align:top;font-size:12px}tr:last-child td{border-bottom:0}td input,td select{width:100%;min-width:80px;border:1px solid #d9e2dd;border-radius:7px;padding:8px;background:#fff;color:var(--ink)}td input[type=number]{min-width:95px}td .date{min-width:100px}.trans-no{font-weight:800;color:var(--green)}.trans-desc{min-width:250px;line-height:1.45}.muted{color:var(--muted)}.section-title{font-weight:800;font-size:13px;margin:18px 0 8px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}.field input,.field select{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;background:#fff}.login{max-width:450px;margin:45px auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}.login h2{margin:0 0 5px}.login p{color:var(--muted);font-size:13px;line-height:1.5}.login .field{margin:14px 0}.login .btn{width:100%;padding:12px}.bottom-actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px;margin-top:18px}.scorebox{border-radius:12px;padding:15px;background:var(--mint);border:1px solid #c9e2d7;margin-top:15px}.scorebox h3{margin:0 0 5px}.scorebox p{margin:0;color:#3b5b4f;line-height:1.5}.empty{padding:28px;text-align:center;color:var(--muted)}.footer{text-align:center;padding:22px;color:var(--muted);font-size:11px}.hidden{display:none!important}.hint{font-size:11px;color:var(--muted);line-height:1.5}.tag{font-size:10px;font-weight:800;border-radius:5px;padding:4px 6px;background:#eaf1ed;color:#2a5a49}.debit{color:#17664c;font-weight:800}.credit{color:#245d9d;font-weight:800}
 @media(max-width:760px){.topbar{padding:14px}.top-inner{align-items:flex-start}.brand h1{font-size:15px}.period{font-size:10px;padding:6px}.wrap{margin:14px auto;padding:0 10px}.welcome{padding:17px;display:block}.welcome h2{font-size:20px}.student-chip{margin-top:15px}.stats{gap:7px}.stat{padding:11px}.stat strong{font-size:16px}.stat span{font-size:10px}.layout{grid-template-columns:1fr}.side{position:static;padding:9px}.side-title{padding:4px 6px 8px}.nav-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}.nav{margin:0;padding:8px;gap:7px}.nav .label{font-size:11px}.nav .n{width:23px;height:23px}.content-head{padding:16px}.content-head h2{font-size:18px}.panel-body{padding:14px}.form-grid{grid-template-columns:1fr}.period{max-width:120px;white-space:normal;text-align:center}.table-wrap{margin-left:-2px;margin-right:-2px}td input,td select{padding:9px}.bottom-actions .btn{flex:1}.side-title{font-size:10px}}
-table.sales-journal{min-width:1100px}table.sales-journal th{white-space:nowrap;text-align:center}table.sales-journal td:nth-child(3) input{min-width:220px}table.sales-recap{min-width:520px}.sj-foot td{font-weight:700;background:#f4f7f5}.sj-foot td:first-child{text-align:right}.sales-journal .c-d,.sales-recap .c-d,.sj-foot td.c-d{background:#e3eefb}.sales-journal .c-k,.sales-recap .c-k,.sj-foot td.c-k{background:#fdeaea}.sales-journal th.c-d,.sales-recap th.c-d{background:#c9ddf6;color:#1b4f8a}.sales-journal th.c-k,.sales-recap th.c-k{background:#f7cfcf;color:#9c2f2f}.c-d input{background:#f6faff!important;border-color:#a9c6ea!important}.c-k input{background:#fff8f8!important;border-color:#eab3b3!important}.sales-journal td.c-d,.sales-recap td.c-d{border-left:2px solid #a9c6ea}.sales-journal td.c-k:nth-child(6),.sales-recap td.c-k:first-of-type{border-left:2px solid #eab3b3}.pj td.c-k{border-left:2px solid #eab3b3}.pj th{white-space:normal!important}input[data-num]{text-align:right;min-width:95px}table.cj{min-width:1750px}.cj td.c-d select{background:#f6faff;border-color:#a9c6ea}.cj td select{min-width:170px}.cj td.c-k select{background:#fff8f8;border-color:#eab3b3}table.gj{min-width:820px}table.gj td:nth-child(3) input{min-width:260px}.gj td.c-d,.gj td.c-k{border-left:2px solid #a9c6ea}.gj td.c-k{border-left-color:#eab3b3}table.fx td input,table.fx td select{min-width:0!important}table.fx th{white-space:normal!important;word-break:break-word}table.fx td input[data-num]{text-align:right}.sl-head{display:flex;justify-content:space-between;gap:12px;font-size:13px;margin:14px 2px 2px}table.sl th:nth-child(n+6){background:#eef2f0}table.sl th.c-d{background:#c9ddf6}table.sl th.c-k{background:#f7cfcf}.sales-journal .c-b,.sj-foot td.c-b{background:#e6f4ea}.sales-journal th.c-b{background:#c5e6cf;color:#1d5a35}.c-b input{background:#f5fbf7!important;border-color:#a8d4b7!important}.ic td.c-d:nth-child(4),.ic td.c-k:nth-child(7),.ic td.c-b:nth-child(10){border-left:2px solid #9aa9a3}table.tbs td{text-align:left;padding:8px 10px}table.tbs td.num{text-align:right;font-variant-numeric:tabular-nums}.tbs td.c-d{border-left:2px solid #a9c6ea}.tbs td.c-k{border-left:2px solid #eab3b3}.key-lock{display:flex;flex-direction:column;gap:10px;max-width:360px}.key-lock input{border:1px solid var(--line);border-radius:9px;padding:12px;font-size:16px}.key-err{color:var(--red);font-weight:700;min-height:1.2em;margin:0}.key-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}.chip{border:1px solid var(--line);background:#fff;border-radius:999px;min-width:42px;padding:8px 12px;font-weight:700;color:var(--ink)}.chip.on{background:var(--green);border-color:var(--green);color:#fff}.chip.done{border-color:#16a34a;color:#15803d;background:#dcfce7}.chip.locked,.chip:disabled{background:#f1f5f9!important;color:#94a3b8!important;border-color:#e2e8f0!important;cursor:not-allowed!important;opacity:.9}.feedback-ok{color:#15803d;font-weight:800}.fb-box{margin-top:10px;padding:12px;border:1px solid #ddd6fe;border-radius:12px;background:#faf8ff;font-size:13px}.fb-list{list-style:none;margin:8px 0 0;padding:0}.fb-list li{padding:7px 9px;margin:4px 0;border-radius:8px;background:#fff;border:1px solid #e9e3f7;line-height:1.45}.fb-list li.fb-salah{border-color:#fca5a5;background:#fff5f5}.fb-list li.fb-kosong{border-color:#fcd34d;background:#fffbeb}.fb-list li.fb-lebih{border-color:#cbd5e1;background:#f8fafc}.fb-list li.fb-benar{border-color:#bbf7d0;background:#f0fdf4}.fb-list small{color:#7f1d1d}.fb-hint{margin:8px 0 0;color:#6f6684;font-size:12px}.keyView{border:0;padding:0;margin:0;min-width:0}.keyView input:disabled,.keyView select:disabled{color:#172522;-webkit-text-fill-color:#172522;opacity:1}.step-box{background:#f4faf7;border:1px solid #bfe0d1;border-radius:12px;padding:14px;margin:12px 0}.step-box.compact{padding:10px 12px}.pbar{height:7px;background:#dcebe4;border-radius:99px;overflow:hidden;margin-bottom:10px}.pbar i{display:block;height:100%;background:var(--green);border-radius:99px}.step-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.step-pill{background:var(--green);color:#fff;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:700}.step-pill.ok{background:#2f9e63}.step-date{font-weight:800}.step-desc{margin:8px 0 4px;line-height:1.5}.step-hint{margin:2px 0 10px;font-size:12.5px;color:var(--muted)}.step-box.compact .step-hint{display:none}.step-actions .btn{width:100%}.step-res{margin-top:10px;border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.5}.step-res ul{margin:6px 0 0;padding-left:18px}.step-res.bad{background:#fdeaea;border:1px solid #eab3b3}.step-res.ok{background:#e3f6ea;border:1px solid #a8d4b7}.step-done{margin-top:10px;font-size:13px}.step-done div{padding:3px 0}#gdBadge{position:fixed;left:10px;bottom:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:9000;background:#123c35;color:#fff;font:600 11px system-ui,sans-serif;padding:6px 11px;border-radius:999px;display:none;opacity:.92}
+table.sales-journal{min-width:1100px}table.sales-journal th{white-space:nowrap;text-align:center}table.sales-journal td:nth-child(3) input{min-width:220px}table.sales-recap{min-width:520px}.sj-foot td{font-weight:700;background:#f4f7f5}.sj-foot td:first-child{text-align:right}.sales-journal .c-d,.sales-recap .c-d,.sj-foot td.c-d{background:#e3eefb}.sales-journal .c-k,.sales-recap .c-k,.sj-foot td.c-k{background:#fdeaea}.sales-journal th.c-d,.sales-recap th.c-d{background:#c9ddf6;color:#1b4f8a}.sales-journal th.c-k,.sales-recap th.c-k{background:#f7cfcf;color:#9c2f2f}.c-d input{background:#f6faff!important;border-color:#a9c6ea!important}.c-k input{background:#fff8f8!important;border-color:#eab3b3!important}.sales-journal td.c-d,.sales-recap td.c-d{border-left:2px solid #a9c6ea}.sales-journal td.c-k:nth-child(6),.sales-recap td.c-k:first-of-type{border-left:2px solid #eab3b3}.pj td.c-k{border-left:2px solid #eab3b3}.pj th{white-space:normal!important}input[data-num]{text-align:right;min-width:95px}table.cj{min-width:1750px}.cj td.c-d select{background:#f6faff;border-color:#a9c6ea}.cj td select{min-width:170px}.cj td.c-k select{background:#fff8f8;border-color:#eab3b3}table.gj{min-width:820px}table.gj td:nth-child(3) input{min-width:260px}.gj td.c-d,.gj td.c-k{border-left:2px solid #a9c6ea}.gj td.c-k{border-left-color:#eab3b3}table.fx td input,table.fx td select{min-width:0!important}table.fx th{white-space:normal!important;word-break:break-word}table.fx td input[data-num]{text-align:right}.sl-head{display:flex;justify-content:space-between;gap:12px;font-size:13px;margin:14px 2px 2px}table.sl th:nth-child(n+6){background:#eef2f0}table.sl th.c-d{background:#c9ddf6}table.sl th.c-k{background:#f7cfcf}.sales-journal .c-b,.sj-foot td.c-b{background:#e6f4ea}.sales-journal th.c-b{background:#c5e6cf;color:#1d5a35}.c-b input{background:#f5fbf7!important;border-color:#a8d4b7!important}.ic td.c-d:nth-child(4),.ic td.c-k:nth-child(7),.ic td.c-b:nth-child(10){border-left:2px solid #9aa9a3}table.tbs td{text-align:left;padding:8px 10px}table.tbs td.num{text-align:right;font-variant-numeric:tabular-nums}.tbs td.c-d{border-left:2px solid #a9c6ea}.tbs td.c-k{border-left:2px solid #eab3b3}.key-lock{display:flex;flex-direction:column;gap:10px;max-width:360px}.key-lock input{border:1px solid var(--line);border-radius:9px;padding:12px;font-size:16px}.key-err{color:var(--red);font-weight:700;min-height:1.2em;margin:0}.key-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}.chip{border:1px solid var(--line);background:#fff;border-radius:999px;min-width:42px;padding:8px 12px;font-weight:700;color:var(--ink)}.chip.on{background:var(--green);border-color:var(--green);color:#fff}.chip.done{border-color:#16a34a;color:#15803d;background:#dcfce7}.chip.locked,.chip:disabled{background:#f1f5f9!important;color:#94a3b8!important;border-color:#e2e8f0!important;cursor:not-allowed!important;opacity:.9}.feedback-ok{color:#15803d;font-weight:800}.fb-box{margin-top:10px;padding:12px;border:1px solid #ddd6fe;border-radius:12px;background:#faf8ff;font-size:13px}.fb-list{list-style:none;margin:8px 0 0;padding:0}.fb-list li{padding:7px 9px;margin:4px 0;border-radius:8px;background:#fff;border:1px solid #e9e3f7;line-height:1.45}.fb-list li.fb-salah{border-color:#fca5a5;background:#fff5f5}.fb-list li.fb-kosong{border-color:#fcd34d;background:#fffbeb}.fb-list li.fb-lebih{border-color:#cbd5e1;background:#f8fafc}.fb-list li.fb-benar{border-color:#bbf7d0;background:#f0fdf4}.fb-list small{color:#7f1d1d}.fb-hint{margin:8px 0 0;color:#6f6684;font-size:12px}.keyView{border:0;padding:0;margin:0;min-width:0}.keyView input:disabled,.keyView select:disabled{color:#1e192d;-webkit-text-fill-color:#1e192d;opacity:1}.step-box{background:#f4faf7;border:1px solid #bfe0d1;border-radius:12px;padding:14px;margin:12px 0}.step-box.compact{padding:10px 12px}.pbar{height:7px;background:#dcebe4;border-radius:99px;overflow:hidden;margin-bottom:10px}.pbar i{display:block;height:100%;background:var(--green);border-radius:99px}.step-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.step-pill{background:var(--green);color:#fff;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:700}.step-pill.ok{background:#2f9e63}.step-date{font-weight:800}.step-desc{margin:8px 0 4px;line-height:1.5}.step-hint{margin:2px 0 10px;font-size:12.5px;color:var(--muted)}.step-box.compact .step-hint{display:none}.step-actions .btn{width:100%}.step-res{margin-top:10px;border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.5}.step-res ul{margin:6px 0 0;padding-left:18px}.step-res.bad{background:#fdeaea;border:1px solid #eab3b3}.step-res.ok{background:#e3f6ea;border:1px solid #a8d4b7}.step-done{margin-top:10px;font-size:13px}.step-done div{padding:3px 0}#gdBadge{position:fixed;left:10px;bottom:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:9000;background:#5b21b6;color:#fff;font:600 11px system-ui,sans-serif;padding:6px 11px;border-radius:999px;display:none;opacity:.92}
 .gd-ios{margin-top:10px;padding:10px 12px;border-radius:10px;background:#fff6dc;color:#5a4300;font-size:12.5px;line-height:1.55;text-align:left}
 body.gd-on{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}body.gd-on input,body.gd-on select{-webkit-user-select:text;user-select:text}
-.gd-endbar{display:none;margin:0 0 14px;padding:13px 15px;border-radius:12px;background:#fff0d6;border:1px solid #e8b84a;color:#5a4300;font-size:13px;line-height:1.5}
+.gd-endbar{display:none;margin:0 0 14px;padding:13px 15px;border-radius:12px;background:#fff0d6;border:1px solid #a78bfa;color:#5a4300;font-size:13px;line-height:1.5}
 body.gd-ended .gd-endbar{display:block}
 body.gd-ended #sheetBody:not([data-sheet="11"])>*:not(#score-result){pointer-events:none;opacity:.72}
-.gd-endbar details{margin-top:8px}.gd-endbar input{padding:8px;border:1px solid #cdb27a;border-radius:8px;width:55%}.gd-endbar button{margin-left:6px;padding:8px 12px;border:0;border-radius:8px;background:#123c35;color:#fff;font-weight:700}
+.gd-endbar details{margin-top:8px}.gd-endbar input{padding:8px;border:1px solid #cdb27a;border-radius:8px;width:55%}.gd-endbar button{margin-left:6px;padding:8px 12px;border:0;border-radius:8px;background:#5b21b6;color:#fff;font-weight:700}
 #gdEndErr{color:#b83a3a;margin-top:5px}
 body{padding-left:env(safe-area-inset-left,0);padding-right:env(safe-area-inset-right,0)}
 @supports (-webkit-touch-callout:none){input,select,textarea{font-size:16px!important}}
 .login .field input,.login .field select{width:100%;border:1.5px solid #c8d6ce;border-radius:10px;padding:12px;font-size:16px;background:#fff}
 .login .rules{margin-top:16px;background:#fff8e7;border:1px solid #f2dfaa;border-radius:11px;padding:12px 14px;font-size:12px;color:#70541a;line-height:1.55}.login .rules ul{margin:6px 0 0;padding-left:18px}
 #kmOv{display:none;position:fixed;inset:0;z-index:99991;background:rgba(10,30,26,.74);align-items:center;justify-content:center;padding:14px}#kmOv.on{display:flex}
-.km-box{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:18px;color:#172522;font-size:14px;line-height:1.5}.km-box h3{margin:0 0 6px;font-size:18px;color:#123c35}.km-box p{margin:0;color:#3b4d47}
+.km-box{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:18px;color:#1e192d;font-size:14px;line-height:1.5}.km-box h3{margin:0 0 6px;font-size:18px;color:#5b21b6}.km-box p{margin:0;color:#3b4d47}
 .km-act{display:flex;gap:8px;margin-top:16px}.km-act .btn{flex:1;padding:12px}
 
 .ats-q{border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0;background:#fff}.ats-q .step-desc{margin:6px 0 0}.question-nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:7px;margin:10px 0 14px}.question-nav .chip{border-radius:9px;padding:9px 6px}.question-nav .chip.on{background:var(--green);color:#fff;border-color:var(--green)}.question-view{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff;margin:10px 0 16px}.question-view .step-desc{line-height:1.6;margin:9px 0 0}.question-view .step-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.ats-nilai{font-size:46px;font-weight:800;color:#123c35;line-height:1.1;margin:4px 0 8px}.ats-nilai small{font-size:16px;font-weight:600;color:#5b7b70}
+.ats-nilai{font-size:46px;font-weight:800;color:#5b21b6;line-height:1.1;margin:4px 0 8px}.ats-nilai small{font-size:16px;font-weight:600;color:#5b7b70}
 .ats-res{list-style:none;margin:12px 0;padding:0;font-size:13px}.ats-res li{display:flex;justify-content:space-between;gap:10px;padding:7px 10px;border-radius:8px;margin:4px 0;background:#fff;border:1px solid #dbe8e1}.ats-res li.bad{background:#fff3f2;border-color:#f3c9c4}.ats-res li.part{background:#fffaea;border-color:#f2dfaa}.ats-res li.part b{color:#9a6a00}.ats-res .sh{font-size:12px;font-weight:400;margin-top:3px;color:#1f7a4d}.ats-res .sh.bad{color:#b3261e}.ats-res li.ok b{color:#1f7a4d}.ats-res li.bad b{color:#b3261e}
-#atsToast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(90px + env(safe-area-inset-bottom));z-index:99992;background:#123c35;color:#fff;font:600 13px system-ui,sans-serif;padding:9px 16px;border-radius:999px;display:none}#atsToast.on{display:block}
+#atsToast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(90px + env(safe-area-inset-bottom));z-index:99992;background:#5b21b6;color:#fff;font:600 13px system-ui,sans-serif;padding:9px 16px;border-radius:999px;display:none}#atsToast.on{display:block}
 .teacher-panel{margin-top:14px;padding:14px;border:1px solid var(--line);border-radius:12px;background:#f8fbf9}
 .teacher-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
 .teacher-actions{display:flex;gap:6px;flex-wrap:wrap}
 .teacher-error{color:var(--red);font-size:12px;min-height:18px}
 .teacher-key{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
 #gmOv{display:none;position:fixed;inset:0;z-index:99990;background:rgba(10,30,26,.74);align-items:flex-start;justify-content:center;overflow:auto;padding:14px}#gmOv.on{display:flex}
-.gm-box{background:#fff;border-radius:16px;max-width:560px;width:100%;padding:16px;margin:auto;color:#172522;font-size:14px}
+.gm-box{background:#fff;border-radius:16px;max-width:560px;width:100%;padding:16px;margin:auto;color:#1e192d;font-size:14px}
 .gm-box .teacher-panel{margin-top:0}.gm-box input[type=password]{width:100%;padding:11px;border:1.5px solid #cfdcd6;border-radius:10px;margin:6px 0}
 
 /* Tema Ungu–Putih–Lavender */
@@ -46,6 +46,21 @@ th{background:#ede9fe;color:#4c1d95}.sheet-badge,.tag{background:#ede9fe;color:#
 .scorebox{background:#ede9fe;border-color:#ddd6fe}.scorebox p{color:#4c1d95}
 #atsToast{background:#6d28d9}#atsToast.success{background:#15803d}#atsToast.error{background:#b91c1c}
 
+#pdfPrintFallback{display:none}
+@media print{
+  body.print-report-mode>*:not(#pdfPrintFallback){display:none!important}
+  body.print-report-mode #pdfPrintFallback{display:block!important}
+  body.print-report-mode{background:#fff!important;padding:0!important;margin:0!important}
+  #pdfPrintFallback{font-family:Arial,Helvetica,sans-serif;color:#1e192d;font-size:10pt}
+  .print-sheet{padding:0 8mm 8mm;max-width:190mm;margin:0 auto}
+  .print-banner{background:#5b21b6!important;color:white!important;padding:12mm 8mm 8mm;margin:0 -8mm 8mm;display:flex;gap:10mm;align-items:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .print-mark{width:18mm;height:18mm;border-radius:4mm;background:#a78bfa!important;color:#5b21b6!important;display:grid;place-items:center;font-size:18pt;font-weight:bold;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .print-eyebrow{font-size:9pt;letter-spacing:1.5px;font-weight:bold;opacity:.85}.print-title{font-size:21pt;font-weight:bold;margin:2mm 0}.print-sub{font-size:10pt;opacity:.9}
+  .print-content h1{font-size:15pt;color:#5b21b6;border-bottom:2px solid #a78bfa;padding-bottom:3mm;margin:4mm 0}
+  .print-content h2{font-size:11pt;color:#5b21b6;background:#ede9fe!important;padding:3mm;border-left:3px solid #a78bfa;margin:5mm 0 2mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .print-content h3{font-size:10pt;color:#6d28d9;margin:3mm 0 1mm;break-after:avoid}
+  .print-row{display:flex;gap:4mm;padding:2mm 1mm;border-bottom:1px solid #e5e0f5;break-inside:avoid}.print-row b{min-width:48mm;color:#6b6080}.print-row span{flex:1;font-weight:600}.print-line{margin:1.2mm 0;line-height:1.4;white-space:pre-wrap}.print-rule{border-top:1px solid #e5e0f5;margin:3mm 0}
+  #pdfPrintFallback footer{margin-top:8mm;border-top:1px solid #e5e0f5;padding-top:3mm;text-align:center;color:#6b6080;font-size:8pt}
 </style>
 </head>
 <body>
@@ -407,19 +422,81 @@ function pdfStepBad(sk,i,rows){const e=(CHK.steps[i]||{})[sk],cfg=CFG[sk],out=ne
 if(e.r.length!==got.rows.length){const pairs=[];got.rows.forEach((row,o)=>e.r.forEach((er,j)=>{let cost=0;cfg.cols.forEach(c=>{if(H(cfg.g,c,row[c])!==er[c])cost++});pairs.push([cost,o,j])}));pairs.sort((x,y)=>x[0]-y[0]||x[1]-y[1]||x[2]-y[2]);const mo={},mj=new Set();pairs.forEach(q=>{if(mo[q[1]]===undefined&&!mj.has(q[2])){mo[q[1]]=q[2];mj.add(q[2])}});got.rows.forEach((row,o)=>{const bad=new Set(),j=mo[o];if(j===undefined){cfg.cols.forEach(c=>{if(String(row[c]||'').trim())bad.add(c)})}else cfg.cols.forEach(c=>{if(H(cfg.g,c,row[c])!==e.r[j][c])bad.add(c)});if(o===0)headBad0.forEach(c=>bad.add(c));if(bad.size)out.set(sourceRows[o],bad)});return out}
 let best=null,bestCost=Infinity;perms(got.rows).forEach(p=>{let cost=0;p.forEach((row,j)=>cfg.cols.forEach(c=>{if(H(cfg.g,c,row[c])!==e.r[j][c])cost++}));if(cost<bestCost){bestCost=cost;best=p}});const headBad=new Set(cfg.head.filter(c=>H(cfg.g,c,got.head[c])!==e.h[c]));best.forEach((row,j)=>{const original=got.rows.indexOf(row),r=sourceRows[original],bad=new Set(cfg.cols.filter(c=>H(cfg.g,c,row[c])!==e.r[j][c]));if(j===0)headBad.forEach(c=>bad.add(c));if(bad.size)out.set(r,bad)});return out}
 function pdfExpRows(sk,i,n){const e=(CHK.steps[i]||{})[sk];return e&&e.r&&e.r.length!==n?e.r.length:0}
+let _pdfGN=null;function pdfGN(){if(!_pdfGN||_pdfGN.i!==PKI)_pdfGN={i:PKI,g:genPkg(PKI)};return _pdfGN.g}
+function pdfPair(sk,c){if(sk==="payment"){if(c==="dototal")return"kototal";if(c==="kototal")return"dototal"}return({debit:"kredit",kredit:"debit",bd:"bk",bk:"bd",dototal:"ototal",ototal:"dototal"})[c]||null}
+function pdfNumFmt(x){const d=String(x==null?"":x).replace(/\D/g,"");return d?d.replace(/\B(?=(\d{3})+(?!\d))/g,"."):""}
+function pdfShow(c,x){x=String(x==null?"":x).trim();if(!x)return"(kosong)";if(NONNUM.has(c))return x;return pdfNumFmt(x)||"0"}
+function pdfStepNotes(sk,i,rows){const cfg=CFG[sk],out=[],e=(CHK.steps[i]||{})[sk];if(!rows||!rows.length)return out;
+  if(!e){out.push("Lembar ini tidak diperlukan pada soal ini, sehingga isiannya tidak ikut dinilai dan dapat mengurangi nilai.");return out}
+  const b=((pdfGN().sc[i]||{}).sh||{})[sk];if(!b)return out;
+  const got=sBlock(sk,STEPD[i]);if(!got)return out;
+  const sourceRows=[];let cur=null;for(let r=0;r<cfg.rows;r++){const t=(aval(sk,r,'tanggal')||'').trim();if(t)cur=(t===STEPD[i]);if(cur&&!t&&!sEmpty(sk,sRow(sk,r)))sourceRows.push(r);else if(t===STEPD[i])sourceRows.push(r)}
+  if(sourceRows.length!==got.rows.length)return out;
+  const ER=b.r.map(r=>Object.assign({},r)),eq=(c,a,x)=>H(cfg.g,c,String(a==null?"":a))===H(cfg.g,c,String(x==null?"":x)),cost=(row,er)=>cfg.cols.reduce((n,c)=>n+(eq(c,row[c],er[c])?0:1),0),map=[];
+  if(ER.length!==got.rows.length){const pairs=[];got.rows.forEach((row,o)=>ER.forEach((er,j)=>pairs.push([cost(row,er),o,j])));pairs.sort((x,y)=>x[0]-y[0]||x[1]-y[1]||x[2]-y[2]);const mj=new Set();pairs.forEach(q=>{if(map[q[1]]===undefined&&!mj.has(q[2])){map[q[1]]=q[2];mj.add(q[2])}})}
+  else{let best=null,bc=Infinity;perms(got.rows).forEach(pm=>{const c=pm.reduce((n,row,j)=>n+cost(row,ER[j]),0);if(c<bc){bc=c;best=pm}});best.forEach((row,j)=>{map[got.rows.indexOf(row)]=j})}
+  got.rows.forEach((row,o)=>{const n=rows.indexOf(sourceRows[o])+1,j=map[o];
+    if(j===undefined){if(!sEmpty(sk,row))out.push("Baris "+n+": baris ini tidak ada pada kunci jawaban (kelebihan baris).");return}
+    const er=ER[j],chk=(c,exp)=>{const act=row[c];if(!nrm(c,act)||eq(c,act,exp))return;const pr=pdfPair(sk,c);
+      if(!nrm(c,exp)&&pr&&!nrm(pr,row[pr])&&eq(pr,act,er[pr]))out.push("Baris "+n+" · "+lab(sk,c)+": nominal "+pdfShow(c,act)+" ditulis di kolom "+lab(sk,c)+", seharusnya di kolom "+lab(sk,pr));
+      else out.push("Baris "+n+" · "+lab(sk,c)+": isian "+pdfShow(c,act)+", seharusnya "+pdfShow(c,exp))};
+    if(o===0)cfg.head.forEach(c=>chk(c,b.h[c]));
+    cfg.cols.forEach(c=>chk(c,er[c]))});
+  if(ER.length>got.rows.length)out.push("Kurang "+(ER.length-got.rows.length)+" baris: lembar ini seharusnya berisi "+ER.length+" baris.");
+  return out}
+function pdfFinNotes(sk,f){const out=[],fk=pdfGN().finKey,cfg=CFG[sk],K=(r,c)=>fk[sk+"_"+r+"_"+c];
+  cfg.cols.forEach(c=>{const a=aval(sk,"tot",c);if(nrm(c,a)&&H(sk,c,a)!==f.tot[c])out.push("Total · "+lab(sk,c)+": isian "+pdfShow(c,a)+", seharusnya "+pdfShow(c,K("tot",c)));
+    const x=aval(sk,"acc",c);if(nrm(c,x)&&f.acc[c]&&H(sk,c,x)!==f.acc[c])out.push("Nomor akun · "+lab(sk,c)+": isian "+pdfShow(c,x)+", seharusnya "+pdfShow(c,K("acc",c)))});
+  const ex={D:[],K:[]};for(let i=0;i<f.n;i++){const da=K("rc"+i,"dacc"),dt=K("rc"+i,"dtot"),ka=K("rc"+i,"kacc"),kt=K("rc"+i,"ktot");if(da||dt)ex.D.push([da,dt]);if(ka||kt)ex.K.push([ka,kt])}
+  const side=(i,S,ac,tc,ids,L)=>{const a=aval(sk,"rc"+i,ac),t=aval(sk,"rc"+i,tc);if(!nrm(ac,a)&&!nrm(tc,t))return;const h=cyrb(sk+".pair|"+nrm(ac,a)+"|"+nrm(tc,t),7);if(ids.includes(h))return;
+    const m=ex[S].find(x=>nrm(ac,x[0])===nrm(ac,a));
+    if(m){if(nrm(tc,t)&&nrm(tc,t)!==nrm(tc,m[1]))out.push("Rekap "+(i+1)+" · "+L+" (akun "+pdfShow(ac,a)+"): total isian "+pdfShow(tc,t)+", seharusnya "+pdfShow(tc,m[1]))}
+    else if(nrm(ac,a))out.push("Rekap "+(i+1)+" · "+L+": akun "+pdfShow(ac,a)+" tidak ada pada kunci rekapitulasi lembar ini.");
+    else out.push("Rekap "+(i+1)+" · "+L+": total "+pdfShow(tc,t)+" tidak sesuai kunci.")};
+  for(let i=0;i<f.n;i++){side(i,"D","dacc","dtot",f.rd,"Debit");side(i,"K","kacc","ktot",f.rk,"Credit")}
+  const tD=aval(sk,"rcT","dtot"),tK=aval(sk,"rcT","ktot");
+  if(nrm("dtot",tD)&&H(sk,"dtot",tD)!==f.rT.dtot)out.push("Total rekapitulasi Debit: isian "+pdfShow("dtot",tD)+", seharusnya "+pdfShow("dtot",K("rcT","dtot")));
+  if(nrm("ktot",tK)&&H(sk,"ktot",tK)!==f.rT.ktot)out.push("Total rekapitulasi Credit: isian "+pdfShow("ktot",tK)+", seharusnya "+pdfShow("ktot",K("rcT","ktot")));
+  return out}
+function printPDFFallback(){
+  try{
+    const report=buildTXT(), lines=report.text.split("\n");
+    let html="",inSection=false;
+    const escH=x=>esc(String(x)).replaceAll(" ","&nbsp;");
+    lines.forEach(line=>{
+      const t=line.trim(); if(!t)return;
+      if(/^LAPORAN HASIL/.test(t)){html+=`<h1>${esc(t)}</h1>`;return}
+      if(/^={5,}$/.test(t)||/^-{5,}$/.test(t)){html+='<div class="print-rule"></div>';return}
+      if(/^[A-H]\. /.test(t)||/^SOAL 1[123] \|/.test(t)){html+=`<h2>${esc(t)}</h2>`;inSection=true;return}
+      if(/^Soal \d+ \|/.test(t)){html+=`<h3>${esc(t)}</h3>`;return}
+      if(/^(Catatan|Nama siswa|Kelas|Paket soal|Waktu|Nilai akhir|Soal benar|Total percobaan|Indikasi|Gangguan singkat|Total durasi|Riwayat aktivitas|Aktivitas \d+)/i.test(t)){
+        const parts=t.split(/\s*:\s*/); if(parts.length>1)html+=`<div class="print-row"><b>${esc(parts.shift())}</b><span>${esc(parts.join(": "))}</span></div>`;else html+=`<p>${esc(t)}</p>`;return;
+      }
+      html+=`<p class="print-line">${esc(t)}</p>`;
+    });
+    let host=document.getElementById("pdfPrintFallback");if(host)host.remove();
+    host=document.createElement("div");host.id="pdfPrintFallback";
+    host.innerHTML=`<div class="print-sheet"><div class="print-banner"><div class="print-mark">AK</div><div><div class="print-eyebrow">LAPORAN HASIL LATIHAN</div><div class="print-title">${"Terbimbing Jurnal"}</div><div class="print-sub">${esc(PK.co)} · Akuntansi</div></div></div><div class="print-content">${html}</div><footer>Dokumen hasil Latihan Terbimbing Jurnal · ${esc(PK.co)}</footer></div>`;
+    document.body.appendChild(host);document.body.classList.add("print-report-mode");
+    const cleanup=()=>{document.body.classList.remove("print-report-mode");host.remove();window.removeEventListener("afterprint",cleanup)};
+    window.addEventListener("afterprint",cleanup);window.print();setTimeout(cleanup,1800);
+    return true;
+  }catch(e){atsToast("Tidak dapat membuka dialog cetak. Gunakan Unduh TXT sebagai pilihan terpisah.");return false}
+}
 function pdfLembarJawaban(doc,y,R){
   const pageW=doc.internal.pageSize.getWidth(),pageH=doc.internal.pageSize.getHeight(),M=12,FW=pageW-2*M,LIM=pageH-14,safe=pdfSafe,pad=1.2,lh=3.1;
-  const newPage=()=>{doc.addPage();y=14;doc.setFont("helvetica","bold");doc.setFontSize(8);doc.setTextColor(18,60,53);doc.text("LEMBAR JAWABAN PER TANGGAL (lanjutan) - "+safe(student.name),M,y);y+=7};
+  const newPage=()=>{doc.addPage();y=14;doc.setFont("helvetica","bold");doc.setFontSize(8);doc.setTextColor(91,33,182);doc.text("LEMBAR JAWABAN PER TANGGAL (lanjutan) - "+safe(student.name),M,y);y+=7};
   const need=h=>{if(y+h>LIM)newPage()};
-  const badge=(x,yy,ok)=>{const f=(typeof ok==="number")?ok:(ok?1:0),t=R?(f>=1?"BENAR":(f<=0?"SALAH":"SEBAGIAN "+Math.round(f*100)+"%")):"BELUM DINILAI";doc.setFont("helvetica","bold");doc.setFontSize(8);if(!R)doc.setTextColor(90,105,98);else if(f>=1)doc.setTextColor(25,120,75);else if(f>0)doc.setTextColor(154,106,0);else doc.setTextColor(180,40,30);doc.text(t,x,yy,{align:"right"})};
-  const bar=(title,ok,showBadge,minH)=>{need(minH||34);doc.setFillColor(232,244,239);doc.setDrawColor(205,222,214);doc.setLineWidth(0.2);doc.roundedRect(M,y,FW,7.4,1.2,1.2,"FD");doc.setFont("helvetica","bold");doc.setFontSize(9);doc.setTextColor(18,60,53);doc.text(safe(title),M+2.5,y+5,{});if(showBadge)badge(M+FW-2.5,y+5,ok);y+=10.5};
-  const note=(t,italic)=>{doc.setFont("helvetica",italic?"italic":"normal");doc.setFontSize(8);doc.setTextColor(90,105,98);doc.splitTextToSize(safe(t),FW).forEach(l=>{need(5);doc.text(l,M,y);y+=4.2});y+=1.5};
+  const badge=(x,yy,ok)=>{const f=(typeof ok==="number")?ok:(ok?1:0),t=R?(f>=1?"BENAR":(f<=0?"SALAH":"SEBAGIAN "+Math.round(f*100)+"%")):"BELUM DINILAI";doc.setFont("helvetica","bold");doc.setFontSize(8);if(!R)doc.setTextColor(100,90,115);else if(f>=1)doc.setTextColor(25,120,75);else if(f>0)doc.setTextColor(154,106,0);else doc.setTextColor(180,40,30);doc.text(t,x,yy,{align:"right"})};
+  const bar=(title,ok,showBadge,minH)=>{need(minH||34);doc.setFillColor(237,233,254);doc.setDrawColor(221,214,254);doc.setLineWidth(0.2);doc.roundedRect(M,y,FW,7.4,1.2,1.2,"FD");doc.setFont("helvetica","bold");doc.setFontSize(9);doc.setTextColor(91,33,182);doc.text(safe(title),M+2.5,y+5,{});if(showBadge)badge(M+FW-2.5,y+5,ok);y+=10.5};
+  const note=(t,italic)=>{doc.setFont("helvetica",italic?"italic":"normal");doc.setFontSize(8);doc.setTextColor(100,90,115);doc.splitTextToSize(safe(t),FW).forEach(l=>{need(5);doc.text(l,M,y);y+=4.2});y+=1.5};
+  const corr=(lines)=>{if(!lines||!lines.length)return;need(14);doc.setFont("helvetica","bold");doc.setFontSize(7.6);doc.setTextColor(150,35,35);doc.text("Keterangan koreksi:",M,y);y+=4;lines.forEach(t=>{doc.splitTextToSize("- "+safe(t),FW-3).forEach((l,k)=>{need(4.5);doc.setFont("helvetica","normal");doc.setFontSize(7.4);doc.setTextColor(150,35,35);doc.text((k?"  ":"")+l,M+1.5,y);y+=3.7})});y+=2.2};
   // tabel generik: spec=[[key,label,bobot,"n"?]], data=[{key:nilai}]
   const grid=(spec,data,width)=>{
     const W=width||FW,sum=spec.reduce((a,c)=>a+c[2],0),ws=spec.map(c=>c[2]*W/sum),fs=6.5;
     doc.setFont("helvetica","bold");doc.setFontSize(6);
     const hl=spec.map((c,i)=>doc.splitTextToSize(safe(c[1]),ws[i]-2*pad).slice(0,3)),hh=Math.max(...hl.map(a=>a.length))*2.7+2.4;
-    const head=()=>{need(hh+6);let x=M;doc.setFillColor(18,60,53);doc.setDrawColor(18,60,53);doc.rect(M,y,W,hh,"F");doc.setFont("helvetica","bold");doc.setFontSize(6);doc.setTextColor(255,255,255);spec.forEach((c,i)=>{hl[i].forEach((ln,j)=>doc.text(ln,x+pad,y+3.1+j*2.7));x+=ws[i]});y+=hh};
+    const head=()=>{need(hh+6);let x=M;doc.setFillColor(91,33,182);doc.setDrawColor(91,33,182);doc.rect(M,y,W,hh,"F");doc.setFont("helvetica","bold");doc.setFontSize(6);doc.setTextColor(255,255,255);spec.forEach((c,i)=>{hl[i].forEach((ln,j)=>doc.text(ln,x+pad,y+3.1+j*2.7));x+=ws[i]});y+=hh};
     head();
     data.forEach(row=>{
       const cl=spec.map((c,i)=>{let raw=safe(row[c[0]]).trim();if(/^pilih/i.test(raw))raw="";const single=c[3]==="n"||/^(tanggal|ref|bukti|invoice|posref|lbl|dacc|kacc)$/.test(c[0])||/acc/.test(c[0]);doc.setFont("helvetica","normal");
@@ -427,20 +504,21 @@ function pdfLembarJawaban(doc,y,R){
         doc.setFontSize(fs);let ls=doc.splitTextToSize(raw,ws[i]-2*pad);if(ls.length>3){ls=ls.slice(0,3);ls[2]=ls[2].slice(0,Math.max(0,ls[2].length-3))+"..."}return {lines:ls.length?ls:[""],fs:fs}});
       const h=Math.max(5.4,Math.max(...cl.map(c=>c.lines.length))*lh+1.8);
       if(y+h>LIM){newPage();head()}
-      let x=M;doc.setDrawColor(205,218,211);doc.setLineWidth(0.15);
-      cl.forEach((c,i)=>{const bad=row.__bad&&row.__bad.includes(spec[i][0]);if(bad)doc.setFillColor(255,210,210);else doc.setFillColor(255,255,255);doc.rect(x,y,ws[i],h);doc.setFont("helvetica",spec[i][0]==="lbl"?"bold":"normal");doc.setFontSize(c.fs);doc.setTextColor(bad?160:23,bad?25:37,bad?25:34);c.lines.forEach((ln,j)=>{const ty=y+3.5+j*lh;if(spec[i][3]==="n")doc.text(ln,x+ws[i]-pad,ty,{align:"right"});else doc.text(ln,x+pad,ty)});x+=ws[i]});
+      let x=M;doc.setDrawColor(221,214,254);doc.setLineWidth(0.15);
+      cl.forEach((c,i)=>{const bad=row.__bad&&row.__bad.includes(spec[i][0]);if(bad)doc.setFillColor(255,210,210);else doc.setFillColor(255,255,255);doc.rect(x,y,ws[i],h,"FD");doc.setFont("helvetica",spec[i][0]==="lbl"?"bold":"normal");doc.setFontSize(c.fs);doc.setTextColor(bad?160:23,bad?25:37,bad?25:34);c.lines.forEach((ln,j)=>{const ty=y+3.5+j*lh;if(spec[i][3]==="n")doc.text(ln,x+ws[i]-pad,ty,{align:"right"});else doc.text(ln,x+pad,ty)});x+=ws[i]});
       y+=h});
     y+=3.5};
   // kelompokkan baris tiap lembar menurut tanggal yang diketik siswa (aturan sama dengan penilai)
   const groups={};
   Object.keys(CFG).forEach(sk=>{const cfg=CFG[sk],map=new Map();let cur=null;for(let r=0;r<cfg.rows;r++){const t=(aval(sk,r,"tanggal")||"").trim();if(t){cur=t;if(!map.has(t))map.set(t,[]);map.get(t).push(r)}else{const empty=cfg.head.concat(cfg.cols).every(c=>!nrm(c,aval(sk,r,c)));if(!empty){const key=cur||"";if(!map.has(key))map.set(key,[]);map.get(key).push(r)}}}groups[sk]=map});
-  const tablesFor=(key,stepIndex=-1)=>{let n=0;Object.keys(CFG).forEach(sk=>{const rows=groups[sk].get(key);if(!rows||!rows.length)return;n++;const spec=PDF_COLS[sk];need(36);doc.setFont("helvetica","bold");doc.setFontSize(8);doc.setTextColor(23,37,34);doc.text(safe(CFG[sk].n)+"  ("+rows.length+" baris"+((stepIndex>=0&&pdfExpRows(sk,stepIndex,rows.length))?", seharusnya "+pdfExpRows(sk,stepIndex,rows.length)+" baris":"")+")",M,y+2.5);y+=4.5;const badMap=stepIndex>=0?pdfStepBad(sk,stepIndex,rows):new Map();grid(spec,rows.map(r=>{const o={};spec.forEach(c=>o[c[0]]=aval(sk,r,c[0]));o.__bad=[...(badMap.get(r)||[])];return o}))});return n};
+  const tablesFor=(key,stepIndex=-1)=>{let n=0;Object.keys(CFG).forEach(sk=>{const rows=groups[sk].get(key);if(!rows||!rows.length)return;n++;const spec=PDF_COLS[sk];need(36);doc.setFont("helvetica","bold");doc.setFontSize(8);doc.setTextColor(30,25,45);doc.text(safe(CFG[sk].n)+"  ("+rows.length+" baris"+((stepIndex>=0&&pdfExpRows(sk,stepIndex,rows.length))?", seharusnya "+pdfExpRows(sk,stepIndex,rows.length)+" baris":"")+")",M,y+2.5);y+=4.5;const badMap=stepIndex>=0?pdfStepBad(sk,stepIndex,rows):new Map();grid(spec,rows.map(r=>{const o={};spec.forEach(c=>o[c[0]]=aval(sk,r,c[0]));o.__bad=[...(badMap.get(r)||[])];return o}));if(R&&stepIndex>=0)corr(pdfStepNotes(sk,stepIndex,rows))});return n};
 
   bar("E. LEMBAR JAWABAN SISWA PER TANGGAL",false,false);
-  note("Bagian ini menampilkan isian siswa pada tiap lembar kerja, dikelompokkan per tanggal soal. Jumlah tabel mengikuti lembar yang diisi siswa pada tanggal tersebut. Isian dibaca berdasarkan tanggal yang diketik siswa; baris tanpa tanggal dianggap lanjutan baris bertanggal di atasnya.",true);
+  note("Bagian ini menampilkan isian siswa pada tiap lembar kerja, dikelompokkan per tanggal soal. Sel merah = isian tidak sesuai kunci dan dijelaskan pada 'Keterangan koreksi'; isian yang dikosongkan tidak dikoreksi. Jumlah tabel mengikuti lembar yang diisi siswa pada tanggal tersebut. Isian dibaca berdasarkan tanggal yang diketik siswa; baris tanpa tanggal dianggap lanjutan baris bertanggal di atasnya.",true);
   for(let i=0;i<STEPD.length;i++){
     bar("Soal "+(i+1)+"  |  "+STEPD[i]+"  |  "+transactions[i][1],R&&(R.p?R.p[i]:R.r[i]),true,62);
     if(!tablesFor(STEPD[i],i)){note("Tidak ada isian pada lembar mana pun untuk tanggal ini.",true)}
+    else if(R){const miss=Object.keys(CHK.steps[i]||{}).filter(sk=>!((groups[sk].get(STEPD[i])||[]).length)).map(sk=>CFG[sk].n);if(miss.length)note("Lembar tidak diisi: "+miss.join(", ")+".",true)}
   }
   // soal 11
   bar("Soal 11  |  Total, nomor akun, dan rekapitulasi",R&&(R.p?R.p[10]:R.r[10]),true,62);
@@ -450,9 +528,9 @@ function pdfLembarJawaban(doc,y,R){
     const rcRows=[];for(let i=0;i<f.n;i++){const o={lbl:"Rekap "+(i+1),dacc:aval(sk,"rc"+i,"dacc"),dtot:aval(sk,"rc"+i,"dtot"),kacc:aval(sk,"rc"+i,"kacc"),ktot:aval(sk,"rc"+i,"ktot")};if(o.dacc||o.dtot||o.kacc||o.ktot)rcRows.push(o)}
     const tD=aval(sk,"rcT","dtot"),tK=aval(sk,"rcT","ktot");if(tD||tK)rcRows.push({lbl:"TOTAL",dacc:"",dtot:tD,kacc:"",ktot:tK});
     if(!cols.length&&!rcRows.length)return;any16=true;
-    need(40);doc.setFont("helvetica","bold");doc.setFontSize(8);doc.setTextColor(23,37,34);doc.text(safe(FINN[sk]),M,y+2.5);y+=4.5;
+    need(40);doc.setFont("helvetica","bold");doc.setFontSize(8);doc.setTextColor(30,25,45);doc.text(safe(FINN[sk]),M,y+2.5);y+=4.5;
     if(cols.length){const spec=[["lbl","Baris",24]].concat(cols.map(c=>[c,lab(sk,c),18,"n"])),tot={lbl:"TOTAL",__bad:[]},acc={lbl:"ACCOUNT NUMBER",__bad:[]};cols.forEach(c=>{tot[c]=aval(sk,"tot",c);acc[c]=aval(sk,"acc",c);if(H(sk,c,tot[c])!==f.tot[c])tot.__bad.push(c);if(f.acc[c]&&H(sk,c,acc[c])!==f.acc[c])acc.__bad.push(c)});grid(spec,[tot,acc])}
-    if(rcRows.length){rcRows.forEach(o=>{o.__bad=[];if(o.lbl==="TOTAL"){if(H(sk,"dtot",o.dtot)!==f.rT.dtot)o.__bad.push("dtot");if(H(sk,"ktot",o.ktot)!==f.rT.ktot)o.__bad.push("ktot")}else{const d=cyrb(sk+".pair|"+nrm("dacc",o.dacc)+"|"+nrm("dtot",o.dtot),7),k=cyrb(sk+".pair|"+nrm("kacc",o.kacc)+"|"+nrm("ktot",o.ktot),7);if(!f.rd.includes(d))o.__bad.push("dacc","dtot");if(!f.rk.includes(k))o.__bad.push("kacc","ktot")}});grid([["lbl","Rekapitulasi",16],["dacc","Debit - Acc. No",24],["dtot","Debit - Total",26,"n"],["kacc","Credit - Acc. No",24],["ktot","Credit - Total",26,"n"]],rcRows,120)}});
+    if(rcRows.length){rcRows.forEach(o=>{o.__bad=[];if(o.lbl==="TOTAL"){if(H(sk,"dtot",o.dtot)!==f.rT.dtot)o.__bad.push("dtot");if(H(sk,"ktot",o.ktot)!==f.rT.ktot)o.__bad.push("ktot")}else{const d=cyrb(sk+".pair|"+nrm("dacc",o.dacc)+"|"+nrm("dtot",o.dtot),7),k=cyrb(sk+".pair|"+nrm("kacc",o.kacc)+"|"+nrm("ktot",o.ktot),7);if(!f.rd.includes(d))o.__bad.push("dacc","dtot");if(!f.rk.includes(k))o.__bad.push("kacc","ktot")}});grid([["lbl","Rekapitulasi",16],["dacc","Debit - Acc. No",24],["dtot","Debit - Total",26,"n"],["kacc","Credit - Acc. No",24],["ktot","Credit - Total",26,"n"]],rcRows,120)}if(R)corr(pdfFinNotes(sk,f))});
   if(!any16)note("Tidak ada isian total, nomor akun, atau rekapitulasi.",true);
   // isian di luar tanggal soal
   const known=new Set(STEPD),extra=new Map();
@@ -462,23 +540,124 @@ function pdfLembarJawaban(doc,y,R){
   return y;
 }
 
-function ensureJsPDF(){return new Promise(res=>{const ok=()=>!!(window.jspdf&&window.jspdf.jsPDF);if(ok())return res(true);const srcs=["https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js","https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"];let i=0;const next=()=>{if(ok())return res(true);if(i>=srcs.length)return res(false);const s=document.createElement("script");let done=false;const fin=()=>{if(done)return;done=true;clearTimeout(t);ok()?res(true):next()};const t=setTimeout(fin,8000);s.onload=fin;s.onerror=fin;s.src=srcs[i++];document.head.appendChild(s)};next()})}
+function ensureJsPDF(){return new Promise(res=>{const ok=()=>!!(window.jspdf&&window.jspdf.jsPDF);if(ok())return res(true);const srcs=["https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js","https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js","https://unpkg.com/jspdf@2.5.1/dist/jspdf.umd.min.js"];let i=0;const next=()=>{if(ok())return res(true);if(i>=srcs.length)return res(false);const sc=document.createElement("script");let done=false;const fin=()=>{if(done)return;done=true;clearTimeout(t);ok()?res(true):next()};const t=setTimeout(fin,10000);sc.onload=fin;sc.onerror=fin;sc.src=srcs[i++];document.head.appendChild(sc)};next()})}
 
-function buildTXT(){const R=practiceResults(),nm=(student.name+"_"+student.cls).replace(/[^A-Za-z0-9_-]+/g,"_");return{text:reportText(),name:"hasil_latihan_terbimbing_jurnal_"+nm+".txt"}}
+function buildTXT(){
+ const R=practiceResults(),A=activitySummary(),L=[],ln=s=>L.push(s);
+ const nm=(String(student.name||"siswa")+"_"+String(student.cls||"")).replace(/[^A-Za-z0-9_-]+/g,"_");
+ const dt=new Date().toLocaleString("id-ID",{dateStyle:"long",timeStyle:"short"});
+ const fr=(sk,o)=>{const cfg=CFG[sk];return cfg.head.concat(cfg.cols).filter(c=>(o[c]||"").trim()).map(c=>lab(sk,c)+": "+o[c].trim()).join(" | ")};
+ const hr="-".repeat(52);
+ const st=i=>{const r=R.rows[i];return r.correct?("Benar pada percobaan ke-"+r.attempts+", nilai "+r.score):(r.attempts?("Belum benar ("+r.attempts+" kali dicoba)"):"Belum dikerjakan")};
+ ln("LAPORAN HASIL LATIHAN TERBIMBING JURNAL - AKUNTANSI");ln(PK.co);ln("=".repeat(52));ln("");
+ ln("A. IDENTITAS SISWA");ln("Nama siswa           : "+(student.name||"-"));ln("Kelas                : "+(student.cls||"-"));ln("Paket soal           : Versi "+PK.id+" - "+PK.co);ln("Waktu aktif latihan  : "+formatDuration(A.activeMs));ln("Waktu laporan dibuat : "+dt);ln("");
+ ln("B. RINGKASAN HASIL");ln("Nilai akhir          : "+(R.final===null?"Belum selesai":R.final+" / 100"));ln("Soal benar           : "+R.done+" dari 11 soal");ln("Total percobaan      : "+R.rows.reduce((a,r)=>a+r.attempts,0)+" kali");ln("");
+ ln("C. CATATAN PENGAWASAN");ln("Indikasi (>= 10 dtk) : "+A.indication+" kali");ln("Gangguan singkat     : "+A.short+" kali (< 10 detik)");ln("Total durasi di luar : "+formatDuration(A.awayMs));ln("Catatan              : Indikasi = catatan aktivitas browser, bukan bukti kecurangan");
+ if(!A.events.length)ln("Riwayat aktivitas    : Tidak ada aktivitas yang tercatat.");else A.events.slice(0,18).forEach((e,i)=>ln("Aktivitas "+(i+1)+" : "+new Date(e.at).toLocaleTimeString("id-ID")+" | "+e.reason+" - "+(e.fullscreen?"Keluar layar penuh":(e.kind==="short"?"Gangguan singkat":"Indikasi"))+" - "+formatDuration(e.duration)));
+ if(A.events.length>18)ln("(+"+(A.events.length-18)+" catatan tambahan tersimpan di browser)");ln("");
+ ln("D. RINGKASAN HASIL PER SOAL");transactions.forEach((t,i)=>ln("Soal "+(i+1)+" | "+t[0]+" | "+t[1]+" - "+st(i)));ln("Soal 11 | Total, nomor akun, rekapitulasi - "+st(10));ln("");
+ ln("");ln("Catatan: laporan ini dibuat otomatis dari data yang tersimpan pada browser perangkat siswa. Kirim file ini kepada guru.");
+ return{text:L.join("\n"),name:"laporan_latihan_terbimbing_"+nm+".txt"}}
 function saveTXT(){const b=buildTXT(),blob=new Blob(["\uFEFF"+b.text.replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=b.name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
 async function shareTXT(){const b=buildTXT();try{const f=new File([b.text],b.name,{type:"text/plain"});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:"Hasil Latihan Terbimbing Jurnal "+student.name});return}}catch(e){if(e&&e.name==="AbortError")return}saveTXT();atsToast("Perangkat tidak mendukung bagikan langsung. TXT diunduh, kirim file itu ke guru.")}
-async function downloadPDF(){let built=null;try{built=await buildPDF()}catch(e){built=null}if(!built){atsToast("PDF belum bisa dibuat. Periksa koneksi internet, atau unduh versi TXT.");return}built.doc.save(built.name)}
-async function sharePDF(){let built=null;try{built=await buildPDF()}catch(e){built=null}if(!built){atsToast("PDF belum bisa dibuat. Periksa koneksi internet, atau unduh versi TXT.");return}
-  try{const blob=built.doc.output("blob"),file=new File([blob],built.name,{type:"application/pdf"});if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:"Hasil Latihan Terbimbing Jurnal "+student.name});return}}catch(e){if(e&&e.name==="AbortError")return}
-  built.doc.save(built.name);atsToast("Perangkat tidak mendukung bagikan langsung. PDF diunduh, kirim file itu ke guru.")}
-async function buildPDF(){if(!(await ensureJsPDF()))return null;const {jsPDF}=window.jspdf,doc=new jsPDF({orientation:"portrait",unit:"mm",format:"a4"}),R=practiceResults(),pageW=doc.internal.pageSize.getWidth(),margin=18;let y=22;
-doc.setFillColor(109,40,217);doc.rect(0,0,pageW,28,"F");doc.setTextColor(255,255,255);doc.setFont("helvetica","bold");doc.setFontSize(16);doc.text("HASIL LATIHAN TERBIMBING JURNAL",margin,13);doc.setFontSize(10);doc.text("Latihan Terbimbing Jurnal",margin,21);
-doc.setTextColor(30,25,45);doc.setFontSize(11);doc.setFont("helvetica","normal");doc.text("Nama: "+student.name,margin,y);y+=7;doc.text("Kelas: "+student.cls,margin,y);y+=12;
-doc.setFont("helvetica","bold");doc.setFontSize(11);doc.text("Rekap percobaan dan nilai",margin,y);y+=8;
-doc.setFillColor(237,233,254);doc.rect(margin,y,pageW-margin*2,9,"F");doc.setFontSize(9);doc.text("No. Soal",margin+3,y+6);doc.text("Percobaan",margin+62,y+6);doc.text("Nilai",margin+122,y+6);y+=9;
-R.rows.forEach((r,i)=>{if(y>265){doc.addPage();y=18}doc.setDrawColor(225,218,242);doc.rect(margin,y,pageW-margin*2,8);doc.setFont("helvetica","normal");doc.text("Soal "+r.question,margin+3,y+5.5);doc.text(r.correct?r.attempts+" kali":"Belum benar",margin+62,y+5.5);doc.text(r.correct?String(r.score):"-",margin+122,y+5.5);y+=8});
-y+=8;doc.setFillColor(109,40,217);doc.roundedRect(margin,y,pageW-margin*2,16,3,3,"F");doc.setTextColor(255,255,255);doc.setFont("helvetica","bold");doc.setFontSize(13);doc.text("Nilai Akhir: "+(R.final===null?"Belum selesai":R.final+" / 100"),margin+5,y+10);
-doc.setTextColor(100,90,115);doc.setFont("helvetica","normal");doc.setFontSize(8);doc.text("Nilai dihitung dari rata-rata 11 soal berdasarkan percobaan sampai benar.",margin,y+24);const A=activitySummary();y+=38;if(y>250){doc.addPage();y=18}doc.setTextColor(35,25,55);doc.setFont("helvetica","bold");doc.setFontSize(11);doc.text("Rekap aktivitas",margin,y);y+=7;doc.setFont("helvetica","normal");doc.setFontSize(9);["Waktu aktif latihan: "+formatDuration(A.activeMs),"Total keluar/terganggu: "+A.total,"Gangguan singkat (<10 detik): "+A.short,"Indikasi (10 detik atau lebih): "+A.indication,"Total durasi di luar: "+formatDuration(A.awayMs)].forEach(t=>{doc.text(t,margin,y);y+=5});y+=3;doc.setFont("helvetica","bold");doc.text("Detail aktivitas",margin,y);y+=6;doc.setFont("helvetica","normal");if(A.events.length){A.events.forEach((e,i)=>{const row=`${i+1}. ${new Date(e.at).toLocaleTimeString("id-ID")} | ${e.reason} - ${e.fullscreen?"Keluar layar penuh":(e.kind==="short"?"Gangguan singkat":"Indikasi")} - ${formatDuration(e.duration)}`;doc.splitTextToSize(row,pageW-margin*2).forEach(line=>{if(y>275){doc.addPage();y=18}doc.text(line,margin,y);y+=4.5})})}else{doc.text("Tidak ada catatan aktivitas keluar/terganggu.",margin,y);y+=5}doc.setFontSize(8);if(y>280){doc.addPage();y=18}doc.text("Catatan: Aktivitas keluar hanya indikasi, bukan bukti pelanggaran.",margin,y+3);return{doc,name:"hasil_latihan_terbimbing_jurnal_"+(student.name+"_"+student.cls).replace(/[^A-Za-z0-9_-]+/g,"_")+".pdf"}}
+async function downloadPDF(){
+  try{atsToast("Menyiapkan PDF...");const r=await buildPDF();if(!r)throw new Error("jsPDF tidak termuat");r.doc.save(r.name);atsToast("PDF diunduh: "+r.name)}
+  catch(e){console.error(e);atsToast("PDF langsung gagal dibuat (perlu internet). Gunakan dialog cetak: pilih Simpan sebagai PDF.");printPDFFallback()}
+}
+async function sharePDF(){
+  try{const r=await buildPDF();if(!r)throw new Error("jsPDF tidak termuat");const blob=r.doc.output("blob"),file=new File([blob],r.name,{type:"application/pdf"});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:r.name});return}
+    r.doc.save(r.name);atsToast("Perangkat tidak mendukung berbagi file langsung. PDF diunduh, kirim file itu ke guru.")}
+  catch(e){if(e&&e.name==="AbortError")return;console.error(e);atsToast("PDF langsung gagal dibuat (perlu internet). Gunakan dialog cetak: pilih Simpan sebagai PDF.");printPDFFallback()}
+}
+async function buildPDF(){
+  if(!(await ensureJsPDF())) return null;
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({orientation:"portrait", unit:"mm", format:"a4"});
+  const R = practiceResults(), A = activitySummary();
+  const dateText = new Date().toLocaleString("id-ID", {dateStyle:"long", timeStyle:"short"});
+  const pageW = doc.internal.pageSize.getWidth();
+  const margin = 18, right = pageW-margin;
+  const nm = (String(student.name||"siswa")+"_"+String(student.cls||"")).replace(/[^A-Za-z0-9_-]+/g,"_");
+  const TTL = "LAPORAN HASIL LATIHAN TERBIMBING JURNAL";
+  let y=44;
+  const ensurePage=(needed)=>{if(y+needed>274){doc.addPage();y=18;doc.setFont("helvetica","bold");doc.setFontSize(9);doc.setTextColor(91,33,182);doc.text(TTL+" (lanjutan)",margin,y);y+=10;}};
+
+  doc.setFillColor(91,33,182);
+  doc.rect(0,0,pageW,34,"F");
+  doc.setTextColor(255,255,255);
+  doc.setFont("helvetica","bold");
+  doc.setFontSize(15);
+  doc.text(TTL, margin, 14);
+  doc.setFontSize(11);
+  doc.setFont("helvetica","normal");
+  doc.text(String(PK.co||"").toUpperCase(), margin, 22);
+  doc.setFontSize(8.5);
+  doc.text("AKUNTANSI PERUSAHAAN DAGANG", margin, 28);
+
+  const section=(title)=>{
+    ensurePage(14);
+    doc.setFillColor(237,233,254); doc.setDrawColor(221,214,254);
+    doc.roundedRect(margin,y,pageW-margin*2,8,1.5,1.5,"FD");
+    doc.setTextColor(91,33,182); doc.setFont("helvetica","bold"); doc.setFontSize(10);
+    doc.text(title,margin+3,y+5.4); y+=12;
+  };
+  const tableRow=(label,value,alt=false)=>{
+    doc.setFont("helvetica","bold");doc.setFontSize(9);
+    const valueLines=doc.splitTextToSize(String(value??"-"),pageW-margin*2-59);
+    const h=Math.max(8,Math.min(valueLines.length,3)*4.2+3.8);
+    ensurePage(h+1);
+    doc.setFillColor(alt?250:255,alt?248:255,255);
+    doc.setDrawColor(229,224,245); doc.rect(margin,y,pageW-margin*2,h,"FD");
+    doc.line(margin+53,y,margin+53,y+h);
+    doc.setTextColor(90,80,110); doc.setFont("helvetica","normal"); doc.setFontSize(9);
+    doc.text(String(label),margin+3,y+5.2);
+    doc.setTextColor(30,25,45); doc.setFont("helvetica","bold");
+    doc.text(valueLines.slice(0,3),margin+56,y+5.2);
+    y+=h;
+  };
+
+  const totTries=R.rows.reduce((a,r)=>a+r.attempts,0);
+  const statusSoal=(i)=>{const r=R.rows[i];return r.correct?("Benar pada percobaan ke-"+r.attempts+" · nilai "+r.score):(r.attempts?("Belum benar ("+r.attempts+" kali dicoba)"):"Belum dikerjakan")};
+
+  section("A. IDENTITAS SISWA");
+  tableRow("Nama siswa",student.name||"-",false);
+  tableRow("Kelas",student.cls||"-",true);
+  tableRow("Paket soal","Versi "+PK.id+" - "+PK.co,false);
+  tableRow("Waktu aktif latihan",formatDuration(A.activeMs),true);
+  tableRow("Waktu laporan dibuat",dateText,false);
+  y+=5;
+  section("B. RINGKASAN HASIL");
+  tableRow("Nilai akhir",R.final===null?"Belum selesai (semua soal harus benar)":(R.final+" / 100"),false);
+  tableRow("Soal benar",R.done+" dari 11 soal",true);
+  tableRow("Total percobaan",totTries+" kali",false);
+  tableRow("Cara penilaian","Rata-rata nilai 11 soal; nilai tiap soal bergantung pada jumlah percobaan sampai benar",true);
+  y+=7;
+  section("C. CATATAN PENGAWASAN");
+  tableRow("Indikasi (>= 10 dtk)",String(A.indication)+" kali",false);
+  tableRow("Gangguan singkat",String(A.short)+" kali (< 10 detik)",true);
+  tableRow("Total durasi di luar",formatDuration(A.awayMs),false);
+  tableRow("Catatan","Indikasi = catatan aktivitas browser, bukan bukti kecurangan",true);
+  if(!A.events.length)tableRow("Riwayat aktivitas","Tidak ada aktivitas yang tercatat.",false);
+  else A.events.slice(0,18).forEach((e,i)=>tableRow("Aktivitas "+(i+1),new Date(e.at).toLocaleTimeString("id-ID")+" | "+e.reason+" - "+(e.fullscreen?"Keluar layar penuh":(e.kind==="short"?"Gangguan singkat":"Indikasi"))+" - "+formatDuration(e.duration),i%2===0));
+  if(A.events.length>18)tableRow("Catatan lainnya",(A.events.length-18)+" catatan tambahan tersimpan di browser.",false);
+  y+=7;
+  section("D. RINGKASAN HASIL PER SOAL");
+  transactions.forEach((t,i)=>tableRow("Soal "+(i+1)+" · "+t[0],t[1]+" — "+statusSoal(i),i%2===1));
+  tableRow("Soal 11","Total, nomor akun, rekapitulasi — "+statusSoal(10),false);
+
+  y+=8;
+  ensurePage(26);
+  doc.setFont("helvetica","normal"); doc.setFontSize(8.5); doc.setTextColor(100,90,115);
+  const noteLines=doc.splitTextToSize("Catatan: laporan ini dibuat otomatis dari data yang tersimpan pada browser perangkat siswa. Kirim file PDF ini kepada guru.",pageW-margin*2);
+  doc.text(noteLines,margin,y);
+  y += noteLines.length*4.5+8;
+  doc.setDrawColor(229,224,245); doc.line(margin,y,right,y); y+=7;
+  doc.setFont("helvetica","normal"); doc.setFontSize(8); doc.setTextColor(120,110,135);
+  doc.text("Dokumen hasil Latihan Terbimbing Jurnal — "+PK.co,pageW/2,y,{align:"center"});
+  {const np=doc.getNumberOfPages(),ph=doc.internal.pageSize.getHeight();for(let i=1;i<=np;i++){doc.setPage(i);doc.setFont("helvetica","normal");doc.setFontSize(7);doc.setTextColor(130,120,145);doc.text(pdfSafe(student.name)+" - "+pdfSafe(student.cls)+" - Hal. "+i+" / "+np,pageW/2,ph-6,{align:"center"})}}
+  return {doc:doc,name:"laporan_latihan_terbimbing_"+nm+".pdf"};
+}
 function showScore(){const R=practiceResults(),el=document.getElementById("score-result")||document.createElement("div");el.id="score-result";el.className="scorebox";el.innerHTML=`<h3>Rekap Latihan</h3><div class="ats-nilai">${R.final===null?"—":fmtNilai(R.final)}<small> / 100</small></div><p>${esc(student.name)} · ${esc(student.cls)}<br>Soal benar: <b>${R.done}</b> / 11</p><ul class="ats-res">${R.rows.map(r=>`<li class="${r.correct?"ok":"bad"}"><span>Soal ${r.question} · ${r.correct?"Benar":"Belum benar"}</span><b>${r.correct?r.attempts+" kali · "+r.score:"—"}</b></li>`).join("")}</ul><div class="bottom-actions"><button class="btn gold" onclick="downloadPDF()">⬇ Unduh PDF</button><button class="btn gold" onclick="saveTXT()">⬇ Unduh TXT</button><button class="btn" onclick="sharePDF()">📤 Bagikan PDF</button><button class="btn" onclick="shareTXT()">📤 Bagikan TXT</button></div>`;if(!el.parentNode)document.getElementById("sheetBody").appendChild(el)}
 function updateGate(){const R=practiceResults();document.querySelectorAll(".dl").forEach(e=>e.classList.toggle("hidden",R.done!==11));const h=document.getElementById("subHint");if(h)h.textContent=R.done===11?"Semua soal sudah benar. Nilai akhir dan laporan siap diunduh.":R.done+" dari 11 soal sudah benar. Lanjutkan latihan hingga semua soal benar.";if(R.done===11)showScore();}
 function fixInvKey(k){const o=Object.assign({},k);["inv0","inv1"].forEach(sk=>{const cfg=CFG[sk],blocks=[];let cur=null;
