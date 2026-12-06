@@ -595,6 +595,33 @@ async function buildPDF(){
   doc.setFontSize(8.5);
   doc.text("AKUNTANSI PERUSAHAAN DAGANG", margin, 28);
 
+  // Kotak nilai besar + predikat
+  const predikatNilai=(n)=>n>=90?["A","Sangat Baik",[91,33,182]]:n>=80?["B","Baik",[91,33,182]]:n>=70?["C","Cukup",[91,33,182]]:["D","Kurang",[91,33,182]];
+  {
+    const done=(R.final!==null&&R.final!==undefined&&!isNaN(Number(R.final)));
+    const nv=done?Number(R.final):null,pr=done?predikatNilai(nv):["-","Belum selesai",[100,90,115]];
+    const bx=margin,bw=pageW-margin*2,bh=40;
+    doc.setFillColor(245,243,255);doc.setDrawColor(196,181,253);doc.setLineWidth(0.4);
+    doc.roundedRect(bx,y,bw,bh,3,3,"FD");doc.setLineWidth(0.2);
+    doc.setFont("helvetica","normal");doc.setFontSize(8);doc.setTextColor(100,90,115);
+    doc.text("NILAI AKHIR",bx+8,y+8);
+    doc.setFont("helvetica","bold");doc.setFontSize(46);doc.setTextColor(91,33,182);
+    const bigTxt=done?String(nv):"-";
+    doc.text(bigTxt,bx+8,y+30);
+    const bwid=doc.getTextWidth(bigTxt);
+    doc.setFont("helvetica","normal");doc.setFontSize(13);doc.setTextColor(100,90,115);
+    doc.text("/ 100",bx+8+bwid+3,y+30);
+    const px=bx+bw-8;
+    doc.setFont("helvetica","normal");doc.setFontSize(8);doc.setTextColor(100,90,115);
+    doc.text("PREDIKAT",px,y+8,{align:"right"});
+    doc.setFont("helvetica","bold");doc.setFontSize(22);doc.setTextColor(pr[2][0],pr[2][1],pr[2][2]);
+    doc.text(pr[0]+" ("+pr[1]+")",px,y+21,{align:"right"});
+    doc.setFont("helvetica","normal");doc.setFontSize(8.5);doc.setTextColor(100,90,115);
+    doc.text("Soal benar "+R.done+" dari 11  |  "+R.rows.reduce((a,r)=>a+r.attempts,0)+" kali percobaan",px,y+31,{align:"right"});
+    doc.text("Kode laporan: LJ-"+String(PK.id||"")+"-"+String(student.cls||"").replace(/[^A-Za-z0-9]+/g,""),px,y+36,{align:"right"});
+    y+=bh+9;
+  }
+
   const section=(title)=>{
     ensurePage(14);
     doc.setFillColor(237,233,254); doc.setDrawColor(221,214,254);
@@ -628,7 +655,7 @@ async function buildPDF(){
   tableRow("Waktu laporan dibuat",dateText,false);
   y+=5;
   section("B. RINGKASAN HASIL");
-  tableRow("Nilai akhir",R.final===null?"Belum selesai (semua soal harus benar)":(R.final+" / 100"),false);
+  tableRow("Nilai akhir",R.final===null?"Belum selesai (semua soal harus benar)":(R.final+" / 100 - "+predikatNilai(Number(R.final))[0]+" ("+predikatNilai(Number(R.final))[1]+")"),false);
   tableRow("Soal benar",R.done+" dari 11 soal",true);
   tableRow("Total percobaan",totTries+" kali",false);
   tableRow("Cara penilaian","Rata-rata nilai 11 soal; nilai tiap soal bergantung pada jumlah percobaan sampai benar",true);
@@ -646,6 +673,11 @@ async function buildPDF(){
   transactions.forEach((t,i)=>tableRow("Soal "+(i+1)+" · "+t[0],t[1]+" — "+statusSoal(i),i%2===1));
   tableRow("Soal 11","Total, nomor akun, rekapitulasi — "+statusSoal(10),false);
 
+  y+=8;
+  section("E. KETERANGAN PENILAIAN");
+  tableRow("Nilai per soal","Benar di percobaan ke-1 = 100, ke-2 = 90, ke-3 = 80, ke-4 = 70, ke-5 dan seterusnya = 60",false);
+  tableRow("Nilai akhir","Rata-rata nilai 11 soal",true);
+  tableRow("Predikat","A (Sangat Baik) 90-100  |  B (Baik) 80-89  |  C (Cukup) 70-79  |  D (Kurang) di bawah 70",false);
   y+=8;
   ensurePage(26);
   doc.setFont("helvetica","normal"); doc.setFontSize(8.5); doc.setTextColor(100,90,115);
